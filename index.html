@@ -227,6 +227,50 @@
       font-size: 13px;
     }
 
+    .price {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 6px 10px;
+      border-radius: 999px;
+      background: rgba(255,138,42,0.18);
+      border: 1px solid rgba(255,138,42,0.35);
+      color: #ffc07c;
+      font-weight: 900;
+      font-size: 13px;
+    }
+
+    .service-box {
+      margin-top: 18px;
+      padding-top: 18px;
+      border-top: 1px solid rgba(255,255,255,0.14);
+    }
+
+    .service-box h3 {
+      color: #ffb36b;
+      margin-bottom: 10px;
+    }
+
+    .service-list {
+      display: grid;
+      gap: 10px;
+      margin-top: 12px;
+    }
+
+    .service-item {
+      background: rgba(255,255,255,0.08);
+      border: 1px solid rgba(255,255,255,0.12);
+      border-radius: 16px;
+      padding: 13px;
+      color: #ddd;
+      font-size: 14px;
+    }
+
+    .service-item strong {
+      color: #ffc07c;
+      display: block;
+      margin-bottom: 4px;
+    }
+
     .gallery-grid {
       display: grid;
       grid-template-columns: 1.2fr 1fr 1fr;
@@ -426,15 +470,15 @@
           <div class="quick-card"><strong>Up to 30 pies</strong><span>Ideal for small private events.</span></div>
           <div class="quick-card"><strong>On-site cooking</strong><span>Fresh, hot pizza at your place.</span></div>
           <div class="quick-card"><strong>Custom menu</strong><span>Classic or build-your-own options.</span></div>
-          <div class="quick-card"><strong>Relaxed vibe</strong><span>More personal than takeout.</span></div>
+          <div class="quick-card"><strong>Mon–Thu delivery</strong><span>Local delivery option in 30519.</span></div>
         </div>
         <div class="mini-menu">
           <h3>Popular choices</h3>
           <div class="menu-list">
-            <div><b>Margherita</b><span>mozzarella • basil</span></div>
-            <div><b>Pepperoni</b><span>classic crowd favorite</span></div>
-            <div><b>White Garlic Ricotta</b><span>creamy • black pepper</span></div>
-            <div><b>Build Your Own</b><span>custom toppings</span></div>
+            <div><b>Margherita</b><span>from $16</span></div>
+            <div><b>Pepperoni</b><span>from $18</span></div>
+            <div><b>White Garlic Ricotta</b><span>from $20</span></div>
+            <div><b>Build Your Own</b><span>from $19</span></div>
           </div>
         </div>
       </aside>
@@ -446,17 +490,25 @@
           <div>
             <div class="eyebrow">Sample menu</div>
             <h1>Choose your pizza night.</h1>
-            <p>These are starter ideas. Final toppings and quantities can be customized for your event.</p>
+            <p>These are starter ideas with suggested starting prices. Final pricing can adjust based on size, toppings, delivery, and event setup.</p>
           </div>
           <button class="back-btn" onclick="showViewByName('home')">← Back Home</button>
         </div>
         <div class="menu-grid">
-          <div class="menu-card"><strong>Margherita</strong><span>Tomato sauce, fresh mozzarella, basil, olive oil.</span><em>Simple, classic, always popular.</em></div>
-          <div class="menu-card"><strong>Pepperoni</strong><span>Mozzarella, house sauce, pepperoni, crisp edges.</span><em>Best crowd pleaser.</em></div>
-          <div class="menu-card"><strong>White Garlic Ricotta</strong><span>Ricotta, garlic, black pepper, mozzarella, olive oil.</span><em>Rich, creamy, and memorable.</em></div>
-          <div class="menu-card"><strong>Garden Veggie</strong><span>Mushrooms, peppers, onion, basil, mozzarella.</span><em>Fresh and colorful.</em></div>
-          <div class="menu-card"><strong>Spicy Honey</strong><span>Pepperoni, chili flakes, mozzarella, honey drizzle.</span><em>Sweet heat option.</em></div>
-          <div class="menu-card"><strong>Build Your Own</strong><span>Guests pick toppings and create their own favorite.</span><em>Great for families and kids.</em></div>
+          <div class="menu-card"><strong>Margherita</strong><span>Tomato sauce, fresh mozzarella, basil, olive oil.</span><em>Simple, classic, always popular.</em><div class="price">Suggested: $16</div></div>
+          <div class="menu-card"><strong>Pepperoni</strong><span>Mozzarella, house sauce, pepperoni, crisp edges.</span><em>Best crowd pleaser.</em><div class="price">Suggested: $18</div></div>
+          <div class="menu-card"><strong>White Garlic Ricotta</strong><span>Ricotta, garlic, black pepper, mozzarella, olive oil.</span><em>Rich, creamy, and memorable.</em><div class="price">Suggested: $20</div></div>
+          <div class="menu-card"><strong>Garden Veggie</strong><span>Mushrooms, peppers, onion, basil, mozzarella.</span><em>Fresh and colorful.</em><div class="price">Suggested: $19</div></div>
+          <div class="menu-card"><strong>Spicy Honey</strong><span>Pepperoni, chili flakes, mozzarella, honey drizzle.</span><em>Sweet heat option.</em><div class="price">Suggested: $21</div></div>
+          <div class="menu-card"><strong>Build Your Own</strong><span>Guests pick toppings and create their own favorite.</span><em>Great for families and kids.</em><div class="price">Suggested: from $19</div></div>
+        </div>
+        <div class="service-box">
+          <h3>Delivery option</h3>
+          <div class="service-list">
+            <div class="service-item"><strong>Monday–Thursday local delivery</strong>Available in ZIP code 30519 for smaller orders when the schedule allows.</div>
+            <div class="service-item"><strong>Suggested delivery fee</strong>$8 within 30519, or free delivery for orders of 6+ pizzas.</div>
+            <div class="service-item"><strong>Event service</strong>On-site pizza experience starts at $250 minimum, with pizza pricing added based on menu and quantity.</div>
+          </div>
         </div>
       </section>
     </main>
@@ -500,7 +552,18 @@
               <li>Backyard gatherings</li>
               <li>Homeschool or church groups</li>
               <li>Up to about 30 pies</li>
+              <li>Suggested pizzas: $16–$21 each</li>
+              <li>Monday–Thursday delivery available in 30519</li>
             </ul>
+
+            <div class="service-box">
+              <h3>Suggested pricing</h3>
+              <div class="service-list">
+                <div class="service-item"><strong>Individual pizzas</strong>$16–$21 each depending on toppings.</div>
+                <div class="service-item"><strong>Small delivery orders</strong>Monday–Thursday in ZIP 30519. Suggested $8 delivery fee, or free for 6+ pizzas.</div>
+                <div class="service-item"><strong>Private on-site events</strong>Suggested $250 minimum service fee plus pizza/menu cost.</div>
+              </div>
+            </div>
 
             <div class="payment-box">
               <h3>Secure payment options</h3>
@@ -534,6 +597,7 @@
             </select>
             <select>
               <option>Event type</option>
+              <option>Monday–Thursday delivery in 30519</option>
               <option>Birthday</option>
               <option>Backyard gathering</option>
               <option>Family event</option>
